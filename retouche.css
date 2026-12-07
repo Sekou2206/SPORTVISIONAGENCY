@@ -1,0 +1,89 @@
+@font-face{font-family:"Barlow";src:url(fonts/barlow-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow";src:url(fonts/barlow-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Barlow";src:url(fonts/barlow-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --sva-red:#d32435;
+  --sva-red-dark:#a81a29;
+  --sva-ink:#f2f2f0;
+  --sva-mute:#9a9ea8;
+  --sva-line:#2c2e35;
+  --sva-card:#1d1f24;
+  --sva-bg:#141519;
+}
+
+html,body,#root,button,input,textarea,select{font-family:"Barlow",Arial,Helvetica,sans-serif !important}
+body{background:var(--sva-bg)}
+
+h1,h2,h3,.section-title,.page-heading h1,.transfer-letters,.hero h1,.hero h2,.editorial h2,.news-masthead h2,.partner-card h3,.athlete-info h3,.player-name{
+  font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif !important;
+  letter-spacing:.01em !important;
+}
+h1,h2{text-transform:uppercase;font-weight:700 !important;line-height:.95 !important}
+h3{font-weight:600 !important}
+em,h1 em,h2 em,h1 i,h2 i{font-style:normal !important;color:var(--sva-red) !important}
+
+.eyebrow,.partner-place,.hero-number,.hero-tag,.transfer-stamp{
+  color:var(--sva-mute) !important;
+  letter-spacing:.16em !important;
+  font-weight:600 !important;
+}
+
+.hero,.week-panel,.panel,.editorial,.partner-card,.feed-card,.athlete,.actions-empty,.transfer-story,.account,.white-btn{
+  border-radius:4px !important;
+  box-shadow:none !important;
+}
+.hero{border:1px solid var(--sva-line)}
+.week-panel,.panel,.editorial,.partner-card,.feed-card,.athlete,.actions-empty{
+  background:var(--sva-card) !important;
+  border:1px solid var(--sva-line) !important;
+}
+.editorial{background:transparent !important;border:0 !important;padding-left:0 !important;padding-right:0 !important}
+.partner-card{background:#18191d !important}
+
+.athlete{transition:border-color .2s ease,transform .2s ease}
+.athlete:hover{border-color:#4a4d56 !important;transform:translateY(-2px)}
+.athlete-art{background:#202228 !important}
+.athlete-art img{filter:saturate(.9) contrast(1.05)}
+.jersey{color:rgba(255,255,255,.05) !important}
+.position{border-radius:2px !important;background:var(--sva-red) !important;color:#fff !important;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:11px !important}
+.position:empty{display:none !important}
+
+.red-btn{border-radius:2px !important;background:var(--sva-red) !important;text-transform:uppercase;letter-spacing:.08em;font-weight:600 !important}
+.red-btn:hover{background:var(--sva-red-dark) !important}
+.white-btn{border:1px solid #3a3d45 !important;background:transparent !important}
+.partner-logo{border-radius:2px !important;background:var(--sva-red) !important;font-family:"Barlow Condensed",sans-serif !important}
+.partner-link,.text-button,.play-circle,.sidebar-note{color:var(--sva-red) !important}
+.partner-link{font-weight:600}
+.partner-tags li{border-radius:2px !important}
+.news-badge{border-radius:2px !important;background:var(--sva-red) !important;color:#fff !important}
+.count{border-radius:2px !important}
+.feed-art{border-radius:2px !important;background:#25272d !important;color:var(--sva-mute) !important}
+.red-line{border-radius:0 !important;width:3px !important;background:var(--sva-red) !important}
+
+[data-sidebar="menu-button"],.peer\/menu-button{border-radius:2px !important}
+[data-active="true"]{background:#24262c !important;box-shadow:inset 2px 0 0 var(--sva-red) !important;color:#fff !important}
+[data-sidebar="menu-button"] > i{display:none !important}
+
+[role="tablist"] [data-state="active"],[role="tab"][data-state="active"]{
+  background:transparent !important;
+  color:#fff !important;
+  border-radius:0 !important;
+  box-shadow:inset 0 -2px 0 var(--sva-red) !important;
+}
+[role="tab"]{border-radius:0 !important}
+
+.card-stats b,.headline-stats b{font-family:"Barlow Condensed",sans-serif !important;font-weight:600}
+.season b{letter-spacing:.08em}
+.news-layout{grid-template-columns:1fr !important}
+.news-feed{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.values>div{background:var(--sva-card) !important;border:1px solid var(--sva-line);border-radius:4px !important}
+.values b{color:var(--sva-red) !important;font-family:"Barlow Condensed",sans-serif;font-size:14px !important}
+.history-row>strong,.history-row strong{color:var(--sva-red) !important;font-family:"Barlow Condensed",sans-serif !important;font-weight:700;font-size:64px !important;line-height:1}
+.headline-stats>div{background:#22242a !important;border:1px solid var(--sva-line) !important;border-radius:4px !important;box-shadow:none !important}
+.headline-stats>div:nth-child(3){background:#22242a !important;border-color:var(--sva-line) !important;box-shadow:inset 3px 0 0 var(--sva-red) !important}
+.headline-stats strong{font-family:"Barlow Condensed",sans-serif !important;font-weight:700 !important}
+.player-role i{display:none !important}
+.media-gallery figure{border-radius:4px !important}
