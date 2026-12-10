@@ -22,21 +22,34 @@ window.SVA_DATA = {
       "height": "",
       "foot": "",
       "number": "",
-      "photo": "",
-      "bio": "Défenseur central au FC Nogentais en Régional 3, également à l'aise en piston droit ou gauche. Accompagné par Sport Vision Agency.",
+      "photo": "killian-mandel-portrait.jpg",
+      "bio": "Cofondateur de Sport Vision Agency et défenseur central au FC Nogentais en Régional 3, également à l'aise en piston droit ou gauche. Éducateur sportif depuis cinq ans, titulaire du diplôme d'éducateur (DF).",
       "links": []
     },
     {
-      "id": "basket-fauteuil",
-      "name": "Nom à préciser",
+      "id": "andre-massouanga",
+      "name": "André Massouanga",
       "club": "Basket fauteuil",
       "position": "",
       "nationality": "",
       "height": "",
       "foot": "",
       "number": "",
-      "photo": "basket-fauteuil-portrait.jpg",
-      "bio": "Joueur de basket fauteuil sélectionné par la Fédération Française Handisport parmi les joueurs éligibles au vote du public pour le All Star Game Basket Fauteuil, le samedi 5 décembre 2026 au Prisme de Bobigny.",
+      "photo": "andre-massouanga-portrait.jpg",
+      "bio": "Joueur de basket fauteuil accompagné par Sport Vision Agency. Il a été sélectionné par la Fédération Française Handisport parmi les joueurs éligibles au vote du public pour le All Star Game Basket Fauteuil du 5 décembre 2026, au Prisme de Bobigny.",
+      "links": []
+    },
+    {
+      "id": "dialla-dianfakha",
+      "name": "Dialla Dianfakha",
+      "club": "Montreuil FC",
+      "position": "",
+      "nationality": "",
+      "height": "",
+      "foot": "",
+      "number": "",
+      "photo": "dialla-dianfakha-portrait.jpg",
+      "bio": "Nouveau joueur de la team Sport Vision Agency, sous les couleurs du Montreuil Football Club.",
       "links": []
     },
     {
@@ -170,32 +183,6 @@ window.SVA_DATA = {
       "links": []
     },
     {
-      "id": "andre-clark-massouanga",
-      "name": "André Clark Massouanga",
-      "club": "",
-      "position": "",
-      "nationality": "",
-      "height": "",
-      "foot": "",
-      "number": "",
-      "photo": "",
-      "bio": "Joueur suivi par Sport Vision Agency.",
-      "links": []
-    },
-    {
-      "id": "dialla-danfakha",
-      "name": "Dialla Danfakha",
-      "club": "",
-      "position": "",
-      "nationality": "",
-      "height": "",
-      "foot": "",
-      "number": "",
-      "photo": "",
-      "bio": "Joueur suivi par Sport Vision Agency.",
-      "links": []
-    },
-    {
       "id": "dare-haqq-moutarou",
       "name": "Daré Haqq Moutarou",
       "club": "",
@@ -277,6 +264,14 @@ window.SVA_DATA = {
       "src": "nolan-mandel-5.jpg"
     },
     {
+      "id": "killian-photo-1",
+      "owner": "killian-mandel",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Killian Mandel, team SVA",
+      "src": "killian-mandel-1.jpg"
+    },
+    {
       "id": "killian-video-1",
       "owner": "killian-mandel",
       "kind": "media",
@@ -285,28 +280,36 @@ window.SVA_DATA = {
       "src": "killian-mandel-hype.mp4"
     },
     {
-      "id": "fauteuil-photo-1",
-      "owner": "basket-fauteuil",
+      "id": "andre-photo-1",
+      "owner": "andre-massouanga",
       "kind": "media",
       "mediaType": "photo",
-      "title": "En match avec Chalon",
-      "src": "basket-fauteuil-1.jpg"
+      "title": "André Massouanga, en match avec Chalon",
+      "src": "andre-massouanga-1.jpg"
     },
     {
-      "id": "fauteuil-photo-2",
-      "owner": "basket-fauteuil",
+      "id": "andre-photo-2",
+      "owner": "andre-massouanga",
       "kind": "media",
       "mediaType": "photo",
-      "title": "À l'entraînement",
-      "src": "basket-fauteuil-2.jpg"
+      "title": "André Massouanga, à l'entraînement",
+      "src": "andre-massouanga-2.jpg"
     },
     {
-      "id": "fauteuil-photo-3",
-      "owner": "basket-fauteuil",
+      "id": "andre-photo-3",
+      "owner": "andre-massouanga",
       "kind": "media",
       "mediaType": "photo",
-      "title": "Au tir",
-      "src": "basket-fauteuil-3.jpg"
+      "title": "André Massouanga, au tir",
+      "src": "andre-massouanga-3.jpg"
+    },
+    {
+      "id": "dialla-photo-1",
+      "owner": "dialla-dianfakha",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Bienvenue à Dialla Dianfakha",
+      "src": "dialla-dianfakha-1.jpg"
     }
   ]
 };

@@ -87,3 +87,23 @@ em,h1 em,h2 em,h1 i,h2 i{font-style:normal !important;color:var(--sva-red) !impo
 .headline-stats strong{font-family:"Barlow Condensed",sans-serif !important;font-weight:700 !important}
 .player-role i{display:none !important}
 .media-gallery figure{border-radius:4px !important}
+.approach{margin-top:72px;padding-top:48px;border-top:1px solid var(--sva-line)}
+.approach p{max-width:760px;color:#b8bbc4;font-size:16px;line-height:1.65;margin:0 0 14px}
+.approach blockquote{margin:28px 0 36px;padding:6px 0 6px 20px;border-left:3px solid var(--sva-red);font-family:"Barlow Condensed",sans-serif;font-size:28px;line-height:1.2;color:var(--sva-ink);max-width:760px}
+.values-4{grid-template-columns:repeat(4,1fr) !important}
+.staff{margin-top:72px;padding-top:48px;border-top:1px solid var(--sva-line)}
+.staff h2{margin:10px 0 28px}
+.staff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.staff-card{background:var(--sva-card);border:1px solid var(--sva-line);border-radius:4px;overflow:hidden}
+.staff-photo{aspect-ratio:4/5;background:#202228;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.staff-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block}
+.staff-initials{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:96px;color:#3a3d45}
+.staff-body{padding:18px 20px 22px}
+.staff-role{color:var(--sva-red);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.staff-body h3{font-size:24px;margin:6px 0 10px}
+.staff-body p{color:#a7aab3;font-size:14px;line-height:1.55;margin:0}
+.footer-insta{color:var(--sva-red);font-weight:600;text-decoration:none}
+.footer-insta:hover{text-decoration:underline}
+@media (max-width:900px){.values-4{grid-template-columns:repeat(2,1fr) !important}.staff-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.values-4,.staff-grid{grid-template-columns:1fr !important}.approach blockquote{font-size:22px}}
+.athlete-art img{object-position:center 18% !important}
