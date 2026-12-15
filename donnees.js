@@ -53,6 +53,45 @@ window.SVA_DATA = {
       "links": []
     },
     {
+      "id": "kelyan-brute-ilokene-lubela",
+      "name": "Kelyan Brute Ilokene Lubela",
+      "club": "VGA Saint-Maur",
+      "position": "",
+      "nationality": "",
+      "height": "",
+      "foot": "",
+      "number": "",
+      "photo": "kelyan-brute-ilokene-lubela-portrait.jpg",
+      "bio": "Joueur suivi par Sport Vision Agency, formé à la VGA Saint-Maur. Il a participé à l'Ibercup d'Estoril au Portugal en juillet 2025.",
+      "links": []
+    },
+    {
+      "id": "jorben-massamba-mpukuta-lubela",
+      "name": "Jorben Massamba Mpukuta Lubela",
+      "club": "VGA Saint-Maur",
+      "position": "",
+      "nationality": "",
+      "height": "",
+      "foot": "",
+      "number": "",
+      "photo": "jorben-massamba-mpukuta-lubela-portrait.jpg",
+      "bio": "Joueur suivi par Sport Vision Agency, sous les couleurs de la VGA Saint-Maur.",
+      "links": []
+    },
+    {
+      "id": "mamadou-magassa",
+      "name": "Mamadou Magassa",
+      "club": "",
+      "position": "",
+      "nationality": "",
+      "height": "",
+      "foot": "",
+      "number": "",
+      "photo": "",
+      "bio": "Joueur suivi par Sport Vision Agency.",
+      "links": []
+    },
+    {
       "id": "kenan-rodrigues-araujo",
       "name": "Kenan Rodrigues Araujo",
       "club": "Évreux · U17 National",
@@ -63,19 +102,6 @@ window.SVA_DATA = {
       "number": "",
       "photo": "",
       "bio": "Joueur suivi par Sport Vision Agency, Évreux en U17 National.",
-      "links": []
-    },
-    {
-      "id": "kelyan-brute-ilokene-lubela",
-      "name": "Kelyan Brute Ilokene Lubela",
-      "club": "",
-      "position": "",
-      "nationality": "",
-      "height": "",
-      "foot": "",
-      "number": "",
-      "photo": "",
-      "bio": "Joueur suivi par Sport Vision Agency.",
       "links": []
     },
     {
@@ -115,19 +141,6 @@ window.SVA_DATA = {
       "number": "",
       "photo": "",
       "bio": "Joueur suivi par Sport Vision Agency, CFC en U17 R1.",
-      "links": []
-    },
-    {
-      "id": "jorben-massamba-mpukuta-lubela",
-      "name": "Jorben Massamba Mpukuta Lubela",
-      "club": "",
-      "position": "",
-      "nationality": "",
-      "height": "",
-      "foot": "",
-      "number": "",
-      "photo": "",
-      "bio": "Joueur suivi par Sport Vision Agency.",
       "links": []
     },
     {
@@ -310,6 +323,54 @@ window.SVA_DATA = {
       "mediaType": "photo",
       "title": "Bienvenue à Dialla Dianfakha",
       "src": "dialla-dianfakha-1.jpg"
+    },
+    {
+      "id": "kelyan-photo-1",
+      "owner": "kelyan-brute-ilokene-lubela",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Kelyan Brute Ilokene Lubela à l'Ibercup d'Estoril",
+      "src": "kelyan-brute-ilokene-lubela-1.jpg"
+    },
+    {
+      "id": "kelyan-photo-2",
+      "owner": "kelyan-brute-ilokene-lubela",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Kelyan Brute Ilokene Lubela à l'entraînement",
+      "src": "kelyan-brute-ilokene-lubela-2.jpg"
+    },
+    {
+      "id": "kelyan-photo-3",
+      "owner": "kelyan-brute-ilokene-lubela",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Kelyan Brute Ilokene Lubela en match",
+      "src": "kelyan-brute-ilokene-lubela-3.jpg"
+    },
+    {
+      "id": "jorben-photo-1",
+      "owner": "jorben-massamba-mpukuta-lubela",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Jorben Massamba Mpukuta Lubela avec la VGA Saint-Maur",
+      "src": "jorben-massamba-mpukuta-lubela-1.jpg"
+    },
+    {
+      "id": "jorben-photo-2",
+      "owner": "jorben-massamba-mpukuta-lubela",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Jorben Massamba Mpukuta Lubela en match",
+      "src": "jorben-massamba-mpukuta-lubela-2.jpg"
+    },
+    {
+      "id": "mamadou-video-1",
+      "owner": "mamadou-magassa",
+      "kind": "media",
+      "mediaType": "video",
+      "title": "Mamadou Magassa, ses actions en match",
+      "src": "mamadou-magassa-video.mp4"
     }
   ]
 };

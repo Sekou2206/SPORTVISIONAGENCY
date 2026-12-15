@@ -107,3 +107,6 @@ em,h1 em,h2 em,h1 i,h2 i{font-style:normal !important;color:var(--sva-red) !impo
 @media (max-width:900px){.values-4{grid-template-columns:repeat(2,1fr) !important}.staff-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.values-4,.staff-grid{grid-template-columns:1fr !important}.approach blockquote{font-size:22px}}
 .athlete-art img{object-position:center 18% !important}
+.partner-logo-img{background:#fff !important;padding:4px;overflow:hidden}
+.partner-logo-img img{width:100%;height:100%;object-fit:contain;display:block}
+.staff-photo img[alt="David Mandel"]{object-position:center 20%}
