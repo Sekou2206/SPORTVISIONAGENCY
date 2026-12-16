@@ -110,3 +110,7 @@ em,h1 em,h2 em,h1 i,h2 i{font-style:normal !important;color:var(--sva-red) !impo
 .partner-logo-img{background:#fff !important;padding:4px;overflow:hidden}
 .partner-logo-img img{width:100%;height:100%;object-fit:contain;display:block}
 .staff-photo img[alt="David Mandel"]{object-position:center 20%}
+body,p,li,span,small,label,a,h1,h2,h3,h4,b,strong,em,blockquote,.eyebrow,.partner-place,.partner-kind,.partner-desc,.staff-role,.staff-body p,.approach p,.values p,.values b,.history-row strong,.feed-art,.sidebar-note,.season,.card-stats span,.headline-stats span{color:#fff !important}
+em,h1 em,h2 em,h1 i,h2 i{color:#fff !important}
+.partner-link,.footer-insta,.text-button{color:#fff !important;text-decoration:underline;text-decoration-color:var(--sva-red);text-underline-offset:4px;text-decoration-thickness:2px}
+.position{color:#fff !important}

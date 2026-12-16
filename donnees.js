@@ -79,6 +79,19 @@ window.SVA_DATA = {
       "links": []
     },
     {
+      "id": "leny-dallier",
+      "name": "Leny Dallier",
+      "club": "RC Épernay Champagne",
+      "position": "Défenseur central",
+      "nationality": "",
+      "height": "188",
+      "foot": "Droit",
+      "number": "",
+      "photo": "leny-dallier-portrait.jpg",
+      "bio": "Défenseur central français et droitier, formé à l'Olympique Suippes et au Stade de Reims, passé par le Racing Club Épernay Champagne et l'US Thionville Lusitanos en U17 National. Sélectionné avec l'équipe du Grand Est en U15 et en U16. Ses points forts : la relance, le jeu aérien, les duels, le leadership et le travail.",
+      "links": []
+    },
+    {
       "id": "mamadou-magassa",
       "name": "Mamadou Magassa",
       "club": "",
@@ -371,6 +384,22 @@ window.SVA_DATA = {
       "mediaType": "video",
       "title": "Mamadou Magassa, ses actions en match",
       "src": "mamadou-magassa-video.mp4"
+    },
+    {
+      "id": "leny-photo-1",
+      "owner": "leny-dallier",
+      "kind": "media",
+      "mediaType": "photo",
+      "title": "Leny Dallier",
+      "src": "leny-dallier-portrait.jpg"
+    },
+    {
+      "id": "leny-video-1",
+      "owner": "leny-dallier",
+      "kind": "media",
+      "mediaType": "video",
+      "title": "Leny Dallier, ses actions en match",
+      "src": "leny-dallier-video.mp4"
     }
   ]
 };
